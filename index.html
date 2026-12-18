@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personal de Martín Baigorria, desarrollador de software de Córdoba, Argentina. Conocé mis proyectos y habilidades en desarrollo web y multiplataforma.">
+    <meta name="author" content="Martín Baigorria">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="fonts.css">
-    <title>Baigorria-Portfolio</title>
+    <title>Martín Baigorria | Desarrollador de Software</title>
 </head>
 <body>
     <header class="header">
-        <img class="img" src="Logo_MB.png" alt="logo-MB">
+        <img class="img" src="Logo_MB.png" alt="logo de Martín Baigorria">
             <nav class="nav a">
                 <a href="#inicio">INICIO</a>
                 <a href="#sobremi">SOBRE MI</a>
@@ -20,18 +22,30 @@
                 <a href="#contacto"><button class="button">CONTACTARME ➔</button></a>
             </nav>    
     </header>
+  <main>  
     <section class="section1" id="inicio">
         <p class="classo">hola, soy</p>
-        <p class="inicio1">Martin</p>
-        <p class="inicio2">Baigorria</p>
+
+        <h1 class="inicio1">
+            Martín
+            <span class="inicio2">Baigorria</span>
+        </h1>
+
         <p class="inicio3">Desarrollador de Software</p>
-        <p class="cardubi">📍 Cordoba, Argentina</p>
-        <p class="desc">"No me detengo hasta que la última línea de código y el último píxel encajen a la perfección. Transformo ideas abstractas en productos digitales precisos, funcionales y atractivos."</p>
-        <a href="#proyectos"><button class="button">VER PROYECTOS</button></a>
-        <a href="#contacto"><button class="button2">CONTACTARME</button></a>
+
+        <div class="cardubi">
+            📍 Córdoba, Argentina
+        </div>
+
+        <p class="desc">
+            "No me detengo hasta que la última línea de código y el último píxel encajen a la perfección. Transformo ideas abstractas en productos digitales precisos, funcionales y atractivos."
+        </p>
+
+        <a href="#proyectos" class="button">VER PROYECTOS</a>
+        <a href="#contacto" class="button2">CONTACTARME</a>
     </section>
     <section class="azul" id="sobremi">
-        <p class="white">Sobre mi</p>
+        <h2 class="white">Sobre mi</h2>
        <ul class="datos">
         <li>🎓 UNRC - Tec.Multiplataforma</li>
         <li>🤝 Trabajo en equipo</li>
@@ -44,41 +58,70 @@ Mi enfoque combina diseño visual con desarrollo lógico y estructurado. Soy obs
 
 Me motiva el trabajo en equipo y el aprendizaje continuo. Fuera del teclado, la música y el fútbol son mis grandes pasiones — dos disciplinas que también enseñan ritmo, colaboración y estrategia.</p>
     </section>
-    <section class="azul-oscuro" id="proyectos">
-        <p class="classo">Lo que construí</p>
-        <p class="white" >Proyectos</p>
-        <div class="contenedor-proyectos">
-            <div class="proyectos">
-                <img class="imagen" src="sprints_ES-scaled.webp" alt="proyecto1">
-                <p>TaskFlow</p>
-                <p >Aplicación de gestión de tareas multiplataforma con autenticación, tableros Kanban y sincronización en tiempo real.</p>
-                <p>
-                    <a class="btn-naranja" href="#">Demo →</a>
-                    <a class="btn-gris" href="#">GitHub</a>
-                </p>
-                </div> 
-                <div class="proyectos">
-                <img class="imagen" src="sprints_ES-scaled.webp" alt="proyecto1">
-                <p>TaskFlow</p>
-                <p >Aplicación de gestión de tareas multiplataforma con autenticación, tableros Kanban y sincronización en tiempo real.</p>
-                <p>
-                    <a class="btn-naranja" href="#">Demo →</a>
-                    <a class="btn-gris" href="#">GitHub</a>
-                </p>
-                </div>
-                <div class="proyectos">
-                <img class="imagen" src="sprints_ES-scaled.webp" alt="proyecto1">
-                <p>TaskFlow</p>
-                <p >Aplicación de gestión de tareas multiplataforma con autenticación, tableros Kanban y sincronización en tiempo real.</p>
-                <p>
-                    <a class="btn-naranja" href="#">Demo →</a>
-                    <a class="btn-gris" href="#">GitHub</a>
-                </p>
-                </div>        
+    
+<section class="azul-oscuro" id="proyectos">
+
+    <p class="classo">Lo que construí</p>
+    <h2 class="white">Proyectos</h2>
+
+    <div class="contenedor-proyectos">
+
+        <div class="proyectos">
+            <img class="imagen"
+                 src="sprints_ES-scaled.webp"
+                 alt="Imagen del proyecto TaskFlow">
+
+            <h3>Caja de Herramientas del Administrador</h3>
+
+            <p>
+                Script desarrollado en Bash para Linux que permite consultar procesos, analizar el almacenamiento y realizar tareas de administración del sistema.
+            </p>
+
+            <p>
+                <a class="btn-naranja" href="#">Demo →</a>
+                <a class="btn-gris" href="#">GitHub</a>
+            </p>
         </div>
-    </section>
+
+        <div class="proyectos">
+            <img class="imagen"
+                 src="gestion.jpeg"
+                 alt="Imagen del proyecto de gestion">
+
+            <h3>Sistema de Gestión Académica</h3>
+
+            <p>
+                Desarrollo de un sistema web para gestionar información de alumnos y profesores, utilizando PHP y MySQL.
+            </p>
+
+            <p>
+                <a class="btn-naranja" href="#">Demo →</a>
+                <a class="btn-gris" href="#">GitHub</a>
+            </p>
+        </div>
+
+        <div class="proyectos">
+            <img class="imagen"
+                 src="portfolio.jpg"
+                 alt="Imagen del proyecto Portfolio">
+
+            <h3>Portfolio Personal</h3>
+
+            <p>
+                Sitio web personal desarrollado con HTML y CSS, con diseño responsive, estructura semántica y organización de contenidos mediante Flexbox.
+            </p>
+
+            <p>
+                <a class="btn-naranja" href="#">Demo →</a>
+                <a class="btn-gris" href="#">GitHub</a>
+            </p>
+        </div>
+
+    </div>
+</section>
+
     <section class="azul" id="certificaciones">
-            <p class="white">Certificaciones y Logros</p> 
+            <h2 class="white">Certificaciones y Logros</h2>
             <div class="cards">
 
                 <div class="card">
@@ -134,8 +177,9 @@ Me motiva el trabajo en equipo y el aprendizaje continuo. Fuera del teclado, la 
     <section class="azul-oscuro" id="testimonios">
         <p class="classo">LO QUE DICEN</p>
        <center> 
-        <p class="white">Testimonios y Recomendaciones</p>
+        <h2 class="white">Testimonios y Recomendaciones</h2>
         <p class="reco">Opiniones de personas con las que he trabajado y colaborado.</p>
+       </center>
         <div class="cards">
 
                 <div class="card1">
@@ -153,36 +197,42 @@ Me motiva el trabajo en equipo y el aprendizaje continuo. Fuera del teclado, la 
                     <p>Ana Rodriguez</p>
                 </div>
             </div>    
-        </center> 
+         
     </section>
     <section class="azul" id="contacto">
       <CENTER>
-        <p class="white">CONSTRUYAMOS LO QUE VIENE</p>
+        <h2 class="white">CONSTRUYAMOS LO QUE VIENE</h2>
 
         <p>¿Tenés un proyecto en mente? ¿Querés colaborar o simplemente charlar de tecnología?</p>
 
         <form>
 
-            <label>NOMBRE</label>
+            <labe for="nombre">NOMBRE</label>
             <input type="text" placeholder="Tu nombre">
 
-            <label>EMAIL</label>
-            <input type="text" placeholder="tu@email.com">
+            <label for="email">EMAIL</label>
+            <input type="email" placeholder="tu@email.com">
 
-            <label>MENSAJE</label>
-            <textarea placeholder="Contame sobre tu proyecto o idea..."></textarea>
+            <label for="mensaje">MENSAJE</label>
+            <textarea placeholder="Contame sobre tu proyecto o idea..." id="mensaje"></textarea>
 
-            <button class="button3" >Enviar mensaje →</button>
+            <button type="submit" class="button3" >Enviar mensaje →</button>
 
         </form>
       </CENTER>
     </section>
-    <footer class="footer">
-        <img class="img" src="Logo_MB.png" alt="logo-MB">
-       <center>
-        <p>Martin Baigorria / Software Developer</p>
-         <p>Cordoba, Argentina</p>
-       </center>
-    </footer>
+    </main>  
+   <footer class="footer">
+    <img
+        class="img"
+        src="Logo_MB.png"
+        alt="Logo de Martín Baigorria"
+    >
+
+    <div>
+        <p>Martín Baigorria / Software Developer</p>
+        <p>Córdoba, Argentina</p>
+    </div>
+</footer>
 </body>
 </html>
