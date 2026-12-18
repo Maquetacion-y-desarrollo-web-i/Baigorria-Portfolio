@@ -110,7 +110,7 @@ body {
     padding: 12px;
 }
 .classo {
-    position: absolute;
+    position: relative;
     top: 20px;
     left: 20px;
     margin: 0;
@@ -236,10 +236,13 @@ body {
     padding: 15px;
 }
 .cards {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 40px 20px;
+   display: grid;
+    grid-template-columns: repeat(3, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1120px;
+    margin: 24px auto 0;
+    padding: 0 20px 40px;
+    align-items: stretch;
 }
 .card {
     width: 100%;
@@ -407,11 +410,13 @@ textarea {
     justify-content: space-between;
 }
 #certificaciones .cards {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(220px, 1fr));
     gap: 20px;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    justify-items: center;
 }
 
 @media (max-width: 768px) {
