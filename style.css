@@ -1,8 +1,5 @@
 @import url('https://googleapis.com');
-
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
@@ -35,6 +32,7 @@ body {
 .header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 20px 0px;
 }
 
@@ -103,6 +101,7 @@ body {
     margin: 0;
     font-family: 'sora';
     font-weight: 800;
+    display: block;
 }
 .inicio3 {
     color: #A0AEC0;
@@ -131,11 +130,13 @@ body {
     margin-bottom: 40px;
 }
 .cardubi {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
     color: white;
-    width: 180px;
-    margin: 0px;
-    padding: 5px;
-    border: 0.2px solid #37869E;
+    margin: 0;
+    padding: 5px 10px;
+    border: 1px solid #37869E;
     border-radius: 5px;
     background-color: #1C2945;
 }
@@ -148,7 +149,7 @@ body {
 .azul {
     background-color: #1C2945;
     width: 100%;
-    height: 550px;
+    min-height: 550px;
     padding: 15px;
 }
 .info {
@@ -174,25 +175,14 @@ body {
   margin-bottom: 20px;
 }
 .proyectos {
-    max-width: 380px;
-    min-height: 520px;
+    width: 100%;
+    max-width: 300px;
     background-color: #1a233a;
     color: white;
-    padding: 24px;
+    padding: 15px;
     font-family: sans-serif;
     border-radius: 10px;
     border: 1px solid #2a3439;
-    min-height: 300px;
-    padding: 24px;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-}
-.proyectos p {
-
 }
 .imagen {
     width: 100%;
@@ -237,33 +227,15 @@ body {
 }
 .contenedor-proyectos {
     display: flex;
-    justify-content: center;
-    gap: 24px;
-    max-width: 1200px;
-    margin: 0 auto;
     flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 }
 .azul-oscuro {
-    height: 550px;
+    min-height: 550px;
+    padding: 15px;
 }
-.cards_certificaciones {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
-.cards_testimonios {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
-#testimonios {
-    position: relative;
+.cards {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -343,8 +315,20 @@ body {
     justify-content: space-evenly;
     background-color: #02071C;
     color: white;
-    padding: 10px;
+    padding: 25px 10px;
     font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+.nav a:hover {
+    color: #F45100;
 }
 h1 {
     margin: 0;
@@ -362,7 +346,9 @@ p {
 form {
     background: #171d1d;
     padding: 20px;
-    width: 700px;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
 }
 
 label {
@@ -393,15 +379,65 @@ textarea {
     color: white;
     border: 0;
 }
-.imgp {
-   width: 900px;
-   filter: drop-shadow(0px 0px 20px #F45100);
+#testimonios .card1 {
+    flex: 1 1 260px;
+    max-width: 340px;
+    min-height: 160px;
+    height: auto;
+    background-color: #1C2945;
+    border: 1px solid #34495e;
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+}
+#certificaciones .card {
+    width: 100%;
+    max-width: 280px;
+    min-height: 150px;
+    height: auto;
+    background-color: #151a1a;
+    border: 1px solid #34495e;
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#certificaciones .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
 }
 
-.footer-info {
-    text-align: center;
-}
-.somi{
-    display: flex;
-    align-items: center;
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+        gap: 12px;
+    }
+
+    .desc {
+        width: 100%;
+    }
+
+    .info {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    form {
+        width: 100%;
+    }
 }
